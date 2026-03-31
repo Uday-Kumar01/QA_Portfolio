@@ -143,15 +143,6 @@ py -m pytest bdd-tests/ --html=reports/bdd-report.html
 
 - **Email:** kumarsudaya65@gmail.com
 - **LinkedIn:** [linkedin.com/in/udaya-kumar-s10](https://linkedin.com/in/udaya-kumar-s10)
-- **Location:** Barrie, Ontario, Canada
-- **Work Authorization:** Valid Canadian Work Permit
-- **Availability:** Open to Work — Remote, Hybrid, or On-site anywhere in Canada
-```
-
----
 
 
-git push origin main
-```
 
----
