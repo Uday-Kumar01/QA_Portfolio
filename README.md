@@ -150,22 +150,8 @@ py -m pytest bdd-tests/ --html=reports/bdd-report.html
 
 ---
 
-Save with Ctrl + S. Then in the terminal:
-```
-git add .
-git commit -m "Update README with professional user story driven approach"
+
 git push origin main
 ```
 
 ---
-
-Then also create one more folder we missed:
-```
-mkdir ai-testing
-```
-
-Push that too:
-```
-git add .
-git commit -m "Add ai-testing folder"
-git push origin main
